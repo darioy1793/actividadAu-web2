@@ -1,4 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { NosotrosService } from '../service/nosotros';
+import { Pducto } from '../service/pducto';
 
 @Component({
   selector: 'app-inicio',
@@ -7,5 +9,9 @@ import { Component } from '@angular/core';
   styleUrl: './inicio.css',
 })
 export class Inicio {
+  private nosotrosService = inject(NosotrosService);
+  
 
+  informacion = this.nosotrosService.obtenerInformacion();
+  
 }

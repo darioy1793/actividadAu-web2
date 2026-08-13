@@ -97,3 +97,197 @@ img{
     color:#555;
     line-height:1.7;
 }
+
+
+/* nosotros */
+
+.nosotros-resumen {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto 30px;
+    padding: 35px 40px;
+    background: linear-gradient(
+        135deg,
+        #111936,
+        #0b1028
+    );
+    border: 1px solid #26345f;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    color: white;
+}
+
+.nosotros-resumen h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+.nosotros-resumen {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.nosotros-resumen h2 {
+    width: 100%;
+}
+
+.mision,
+.vision {
+    flex: 1;
+    min-width: 300px;
+    max-width: 520px;
+    padding: 25px;
+    background: #151d3d;
+    border-radius: 14px;
+    border-left: 4px solid #00e5ff;
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.mision:hover,
+.vision:hover {
+    transform: translateY(-5px);
+    box-shadow:0 10px 25px rgba(0, 229, 255, 0.15);
+}
+
+
+
+.mision h3,
+.vision h3 {
+    margin-bottom: 12px;
+    font-size: 21px;
+    color: #00e5ff;
+}
+
+.mision p,
+.vision p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #d8def0;
+    text-align: justify;
+}
+
+.nosotros-resumen::after {
+    content: "";
+    width: 100%;
+    height: 3px;
+    margin-top: 20px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #00e5ff,
+        transparent
+    );
+    border-radius: 10px;
+}
+
+/*productos*/
+
+.productos-resumen {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 35px 40px;
+    background: linear-gradient(
+        135deg,
+        #111936,
+        #0b1028
+    );
+
+    border: 1px solid #26345f;
+    border-radius: 18px;
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.35);
+    color: white;
+}
+
+.productos-resumen h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.descripcion-productos {
+    text-align: center;
+    color: #aeb8d4;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+
+.productos-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(4, 1fr);
+    gap: 20px;
+}
+
+.producto-card {
+    background: #151d3d;
+    border-radius: 14px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #26345f;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.producto-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 229, 255, 0.15);
+    border-color: #00e5ff;
+}
+
+.producto-card img {
+    width: 150px;
+    height: 150px;
+
+    object-fit: contain;
+
+    margin-bottom: 15px;
+}
+
+.producto-card h3 {
+    color: white;
+    font-size: 17px;
+    min-height: 42px;
+    margin-bottom: 10px;
+}
+
+.precio {
+    color: #00e5ff;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* Disponible */
+
+.disponible {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: rgba(0, 255, 170, 0.12);
+    color: #00ffaa;
+    font-size: 13px;
+}
+
+/* Agotado */
+
+.agotado {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: rgba(255, 70, 70, 0.12);
+    color: #ff6b6b;
+    font-size: 13px;
+}
