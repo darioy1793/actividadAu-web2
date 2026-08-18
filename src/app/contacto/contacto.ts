@@ -27,4 +27,8 @@ enviar() {
     alert('El formulario tiene ingresados de manera incorrecta')
   }
 }
+
+nosPermiteSalir(){
+  return this.formularioContacto.dirty;
+}
 }
