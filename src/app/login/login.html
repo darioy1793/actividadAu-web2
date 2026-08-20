@@ -1,0 +1,13 @@
+<form [formGroup]="formularioLogin" (ngSubmit)="ingresar()">
+    <label for="">Usuario</label>
+    <input formControlName="usuario" type="text">
+      <label for="">Contraseña</label>
+    <input formControlName="contraseña" type="password">
+
+    @if (errorLogin()) {
+        <p>usuario o contraseña</p>
+    }
+    <button type="submit">Entrar</button>
+</form>
+
+

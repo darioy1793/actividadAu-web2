@@ -1,4 +1,4 @@
-import { Component,inject,Inject } from '@angular/core';
+import { Component,inject,Inject, signal } from '@angular/core';
 import { Pducto } from '../service/pducto';
 
 @Component({
@@ -13,11 +13,12 @@ export class Productos {
 
   private productosService = inject(Pducto);
 
-  productos:any[]=[];
+  productos= signal<any[]>([]);
 
   ngOnInit(){
     this.productosService.obtenerProductos().subscribe(data =>{
-      this.productos=data
+      this.productos.set(data);
+      console.log(data);
     });
   }
   
